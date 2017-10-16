@@ -1,4 +1,4 @@
-* review the analysis pipeline
+* review the maizecode TF analytical pipeline
   * go through the analysis steps
   * interpret the results for each step (quality control, alignment, peak callings, and **gene functional annotation**)
 * expected from Jack
