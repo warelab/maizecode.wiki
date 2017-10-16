@@ -1,3 +1,4 @@
+* double check data resource, the TF chip-seq data is indeed maizecode project
 * review the maizecode TF analytical pipeline
   * go through the analysis steps
   * interpret the results for each step (quality control, alignment, peak callings, and **gene functional annotation**)
