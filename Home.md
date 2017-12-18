@@ -5,4 +5,4 @@ Meeting minutes:
 * [September 25, 2017, Monday](https://github.com/liyawang/maizecode/wiki/September-25,-2017,-Monday)
 
 Metadata meeting:
-* [December 12, 2017, Tuesday](https://github.com/liyawang/maizecode/wiki/October-11,-2017,-Wednesday)
+* [December 12, 2017, Tuesday](https://github.com/warelab/maizecode/wiki/Metadata-meeting-Dec12,-2017--Kapeel)
