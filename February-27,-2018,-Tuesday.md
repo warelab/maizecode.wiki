@@ -20,3 +20,6 @@
       * Repeat the workflow for other replicates and controls
       * Combine or merge for following steps
       * Summary and illustrate how to apply to new data
+  * Not discussed
+    * Improving app interface (parameter description)
+    * Convert Homer output for another tool, score column is not right
