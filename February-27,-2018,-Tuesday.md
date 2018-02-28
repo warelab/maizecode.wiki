@@ -5,7 +5,7 @@
 * Action
   * Check YFP expression by constructing pseudo genome and gene
 * Liya, Xiaofei separate meeting
-  * No much progress after three weeks
+  * Progress after three weeks
   * Visualization
     * Difference between ChipSEEK and HOMER annotation
       * Seems like ChipSEEK is ignoring the gene that overlaps with the peak and chooses a nearby peak to annotate
